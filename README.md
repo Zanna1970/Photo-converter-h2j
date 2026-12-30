@@ -49,7 +49,15 @@ If you bundle the application into a standalone `.exe` (for example with PyInsta
 
 *by Zanna1970 · v.03.2026*
 
-## Download
-Scarica l'ultima versione (eseguibile + licenze) dalla sezione [Releases](https://github.com/Zanna1970/Photo-converter-h2j/releases/latest).
-
 ![Downloads](https://img.shields.io/github/downloads/Zanna1970/Photo-converter-h2j/total)
+![Release](https://img.shields.io/github/v/release/Zanna1970/Photo-converter-h2j)
+![Stars](https://img.shields.io/github/stars/Zanna1970/Photo-converter-h2j)
+
+## Download
+Download the latest version (executable + licenses) from the [Releases](https://github.com/Zanna1970/Photo-converter-h2j/releases/latest) page.
+
+> **Note for Windows Users (SmartScreen Warning):**  
+> Because this is a new, unsigned executable, Windows Defender SmartScreen may display a **"Windows protected your PC"** warning (*Unknown publisher*). This is normal for free, open-source apps that aren't digitally signed. To run the app, simply click **More info** and then **Run anyway**.
+
+## Feedback & Issues
+Found a bug or have a feature request? [Open an Issue](https://github.com/Zanna1970/Photo-converter-h2j/issues/new).
