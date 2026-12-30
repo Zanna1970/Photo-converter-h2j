@@ -48,3 +48,5 @@ If you bundle the application into a standalone `.exe` (for example with PyInsta
 ---
 
 *by Zanna1970 · v.03.2026*
+
+![Downloads](https://img.shields.io/github/downloads/Zanna1970/Photo-converter-h2j/total)
