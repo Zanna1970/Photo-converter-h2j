@@ -49,4 +49,6 @@ If you bundle the application into a standalone `.exe` (for example with PyInsta
 
 *by Zanna1970 · v.03.2026*
 
+## Download
+Scarica l'ultima versione (eseguibile + licenze) dalla sezione [Releases](https://github.com/Zanna1970/Photo-converter-h2j/releases/latest).
 ![Downloads](https://img.shields.io/github/downloads/Zanna1970/Photo-converter-h2j/total)
